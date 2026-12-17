@@ -154,7 +154,7 @@ export default function Gift() {
           <h3>No gifts available</h3>
 
           <p>
-            New digital gift cards will appear here
+            New gift items will appear here
             once they become available.
           </p>
         </div>
