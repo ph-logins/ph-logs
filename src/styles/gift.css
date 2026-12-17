@@ -232,6 +232,126 @@
   }
 }
 
+
+/* =========================
+   GIFT LOADING SKELETON
+========================= */
+
+.gift-skeleton-card {
+  pointer-events: none;
+}
+
+/* Base shimmer */
+.gift-page .skeleton {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+body.light-theme .gift-page .skeleton {
+  background: #e5e7eb;
+}
+
+.gift-page .skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.18),
+    transparent
+  );
+
+  animation: gift-skeleton-loading 1.2s infinite;
+}
+
+body.light-theme .gift-page .skeleton::after {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.7),
+    transparent
+  );
+}
+
+@keyframes gift-skeleton-loading {
+  to {
+    transform: translateX(100%);
+  }
+}
+
+/* Image */
+.gift-image.skeleton {
+  border-radius: 0;
+  height: 155px;
+}
+
+/* Category */
+.gift-category-skeleton {
+  width: 85px;
+  height: 22px;
+  margin-bottom: 12px;
+  border-radius: 5px;
+}
+
+/* Product name */
+.gift-name-skeleton {
+  width: 75%;
+  height: 15px;
+  margin-bottom: 18px;
+}
+
+/* Price */
+.gift-price-label-skeleton {
+  width: 38px;
+  height: 10px;
+  margin-bottom: 7px;
+}
+
+.gift-price-skeleton {
+  width: 85px;
+  height: 17px;
+}
+
+/* Add button */
+.gift-button-skeleton {
+  width: 65px;
+  height: 35px;
+  border-radius: 8px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .gift-image.skeleton {
+    height: 115px;
+  }
+
+  .gift-category-skeleton {
+    width: 70px;
+    height: 18px;
+  }
+
+  .gift-name-skeleton {
+    height: 13px;
+    width: 85%;
+  }
+
+  .gift-price-skeleton {
+    width: 65px;
+    height: 14px;
+  }
+
+  .gift-button-skeleton {
+    width: 48px;
+    height: 30px;
+  }
+}
+
+
 @media (max-width: 360px) {
   .gift-grid {
     grid-template-columns: 1fr;
