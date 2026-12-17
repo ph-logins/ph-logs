@@ -12,6 +12,39 @@ const API_URL = (
   "https://ph-logs-backend.onrender.com"
 ).replace(/\/$/, "");
 
+
+const GiftSkeleton = () => (
+  <div className="gift-grid">
+    {Array.from({ length: 6 }).map((_, index) => (
+      <div className="gift-card gift-skeleton-card" key={index}>
+
+        {/* Image skeleton */}
+        <div className="gift-image skeleton" />
+
+        {/* Product details */}
+        <div className="gift-details">
+
+          <div className="skeleton gift-category-skeleton" />
+
+          <div className="skeleton gift-name-skeleton" />
+
+          <div className="gift-card-bottom">
+
+            <div className="gift-price">
+              <div className="skeleton gift-price-label-skeleton" />
+              <div className="skeleton gift-price-skeleton" />
+            </div>
+
+            <div className="skeleton gift-button-skeleton" />
+
+          </div>
+
+        </div>
+      </div>
+    ))}
+  </div>
+);
+
 export default function Gift() {
   const { addToCart } = useCart();
 
@@ -95,10 +128,7 @@ export default function Gift() {
 
       {/* Loading */}
       {loading ? (
-        <div className="gift-empty">
-          <FiGift size={35} />
-          <p>Loading available gifts...</p>
-        </div>
+  <GiftSkeleton />
       ) : error ? (
 
         /* Error */
