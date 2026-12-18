@@ -97,7 +97,7 @@ function App() {
 />    
 
                     <Route
-  path="/gift/order-success"
+  path="/gift/order-confirmation"
   element={<OrderConfirmation />}
 />
 
