@@ -36,7 +36,13 @@ const OrderConfirmation = () => {
   };
 
   // Do not display a successful order if no confirmed order was supplied.
-  if (!order || !order.orderId || order.paymentStatus !== "success") {
+if (
+    !order ||
+    !order.orderId ||
+    !["success", "successful"].includes(
+        String(order.paymentStatus).toLowerCase()
+    )
+) {
     return (
       <div className="order-confirmation-page">
         <div className="confirmation-empty">
