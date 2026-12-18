@@ -703,20 +703,21 @@ const Checkout = () => {
         );
       }
 
-      const confirmedOrder = response.data.order;
+    const confirmedOrder = response.data.order;
 
-      // Refresh wallet balance after confirmed deduction.
-      await refreshBalance();
+// Refresh wallet balance after successful payment.
+await refreshBalance();
 
-      // Remove purchased products from cart.
-      clearCart();
+// Clear purchased products from cart.
+clearCart();
 
-      // Redirect to Gift History.
-      navigate("/gift/history", {
-        state: {
-          order: confirmedOrder,
-        },
-      });
+// Navigate to order confirmation.
+navigate("/gift/order-confirmation", {
+    replace: true,
+    state: {
+        order: confirmedOrder,
+    },
+});
 
     } catch (err) {
       console.error("Gift checkout error:", err);
