@@ -703,7 +703,7 @@ const Checkout = () => {
         );
       }
 
-    const confirmedOrder = response.data.order;
+   const confirmedOrder = response.data.order;
 
 // Refresh wallet balance after successful payment.
 await refreshBalance();
