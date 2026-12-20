@@ -31,6 +31,7 @@ import OrderConfirmation from "./pages/OrderConfirmation";
 import Support from "./pages/Support";
 import Settings from "./pages/Settings";
 import Appearance from "./pages/Appearance";
+import GiftOrderDetails from "./pages/GiftOrderDetails";
 
 import "./App.css";
 
@@ -99,6 +100,11 @@ function App() {
                     <Route
   path="/gift/order-confirmation"
   element={<OrderConfirmation />}
+/>
+
+    <Route
+  path="/gift/orders/:orderId"
+  element={<GiftOrderDetails />}
 />
 
                 <Route
