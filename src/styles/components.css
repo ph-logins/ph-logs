@@ -1,3 +1,4 @@
+
 /* =========================
    ANNOUNCEMENT MODAL
 ========================= */
@@ -35,6 +36,8 @@
     animation: popup .35s ease;
 }
 
+/* CLOSE BUTTON */
+
 .announcement-close {
     position: absolute;
     top: 15px;
@@ -58,30 +61,35 @@
     transform: rotate(90deg);
 }
 
+/* ANNOUNCEMENT ICON */
+
 .announcement-icon {
     width: 72px;
     height: 72px;
-    margin: auto;
+    margin: 0 auto 22px;
     border-radius: 50%;
     background: linear-gradient(
         135deg,
-        var(--primary),
-        var(--primary-light)
+        #25D366,
+        #128C7E
     );
     color: #fff;
     font-size: 32px;
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-bottom: 22px;
-    box-shadow: 0 0 35px rgba(124, 58, 237, .35);
+    box-shadow: 0 0 35px rgba(37, 211, 102, .25);
 }
+
+/* TITLE */
 
 .announcement-modal h2 {
     color: var(--text);
     font-size: 28px;
     margin-bottom: 14px;
 }
+
+/* DESCRIPTION */
 
 .announcement-modal p {
     color: var(--text-secondary);
@@ -90,7 +98,9 @@
     font-size: 15px;
 }
 
-.telegram-btn {
+/* WHATSAPP BUTTON */
+
+.whatsapp-btn {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -100,19 +110,32 @@
     border-radius: 14px;
     background: linear-gradient(
         135deg,
-        var(--info),
-        #0088cc
+        #25D366,
+        #128C7E
     );
     color: #fff;
     font-weight: 700;
     text-decoration: none;
     transition: .25s;
+    box-shadow: 0 8px 20px rgba(37, 211, 102, .15);
 }
 
-.telegram-btn:hover {
+.whatsapp-btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 12px 28px rgba(59, 130, 246, .3);
+    background: linear-gradient(
+        135deg,
+        #20BD5A,
+        #0F806F
+    );
+    box-shadow: 0 12px 28px rgba(37, 211, 102, .25);
 }
+
+.whatsapp-btn svg {
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+/* DISMISS BUTTON */
 
 .announcement-dismiss {
     margin-top: 16px;
@@ -128,6 +151,8 @@
 .announcement-dismiss:hover {
     color: var(--text);
 }
+
+/* ANIMATIONS */
 
 @keyframes popup {
     from {
@@ -151,15 +176,40 @@
     }
 }
 
+/* RESPONSIVE DESIGN */
+
 @media (max-width: 768px) {
     .announcement-modal {
         padding: 28px 22px;
+        max-width: 420px;
     }
 
     .announcement-modal h2 {
         font-size: 23px;
     }
+
+    .announcement-modal p {
+        font-size: 14px;
+    }
 }
+
+@media (max-width: 380px) {
+    .announcement-modal {
+        padding: 26px 18px;
+        border-radius: 20px;
+    }
+
+    .announcement-icon {
+        width: 64px;
+        height: 64px;
+        font-size: 28px;
+    }
+
+    .announcement-modal h2 {
+        font-size: 21px;
+    }
+}
+
 
 /* =========================
    STAT CARD SKELETON
