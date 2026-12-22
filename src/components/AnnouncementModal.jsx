@@ -1,81 +1,8 @@
-// import { useState, useEffect } from "react";
-// import {
-//     FiX,
-//     FiBell,
-//     FiSend,
-// } from "react-icons/fi";
-
-// import "../styles/components.css";
-
-// const AnnouncementModal = () => {
-//     const [open, setOpen] = useState(false);
-
-//     useEffect(() => {
-//         const hidden = localStorage.getItem("announcement_closed");
-
-//         if (!hidden) {
-//             setOpen(true);
-//         }
-//     }, []);
-
-//     const closeModal = () => {
-//         localStorage.setItem("announcement_closed", "true");
-//         setOpen(false);
-//     };
-
-//     if (!open) return null;
-
-//     return (
-//         <div className="announcement-overlay">
-//             <div className="announcement-modal">
-//                 <button
-//                     className="announcement-close"
-//                     onClick={closeModal}
-//                 >
-//                     <FiX />
-//                 </button>
-
-//                 <div className="announcement-icon">
-//                     <FiBell />
-//                 </div>
-
-//                 <h2>Welcome to PH Logs 🎉</h2>
-
-//                 <p>
-//                     Join our official Telegram community to receive
-//                     important announcements, support updates, new
-//                     countries, services, giveaways, and platform news.
-//                 </p>
-
-//                 <a
-//                     href="https://t.me/"
-//                     target="_blank"
-//                     rel="noopener noreferrer"
-//                     className="telegram-btn"
-//                 >
-//                     <FiSend />
-//                     Join Telegram Channel
-//                 </a>
-
-//                 <button
-//                     className="announcement-dismiss"
-//                     onClick={closeModal}
-//                 >
-//                     Maybe Later
-//                 </button>
-//             </div>
-//         </div>
-//     );
-// };
-
-// export default AnnouncementModal;
-
-
 
 import { useState, useEffect } from "react";
 import {
     FiX,
-    FiBell,
+    FiHeadphones,
     FiMessageCircle,
 } from "react-icons/fi";
 
@@ -85,7 +12,7 @@ const AnnouncementModal = () => {
     const [open, setOpen] = useState(false);
 
     useEffect(() => {
-        const hidden = localStorage.getItem("announcement_closed");
+        const hidden = localStorage.getItem("whatsapp_support_closed");
 
         if (!hidden) {
             setOpen(true);
@@ -93,7 +20,7 @@ const AnnouncementModal = () => {
     }, []);
 
     const closeModal = () => {
-        localStorage.setItem("announcement_closed", "true");
+        localStorage.setItem("whatsapp_support_closed", "true");
         setOpen(false);
     };
 
@@ -105,31 +32,33 @@ const AnnouncementModal = () => {
                 <button
                     className="announcement-close"
                     onClick={closeModal}
+                    aria-label="Close announcement"
                 >
                     <FiX />
                 </button>
 
                 <div className="announcement-icon">
-                    <FiBell />
+                    <FiHeadphones />
                 </div>
 
-                <h2>Join the PH Logs WhatsApp Community 🎉</h2>
+                <h2>Need Help? We're Here for You! 💬</h2>
 
                 <p>
-                    Stay connected with PH Logs! Join our official
-                    WhatsApp community to receive important announcements,
-                    platform updates, new countries and services,
-                    giveaways, and the latest news.
+                    Have questions, need assistance, or experiencing
+                    an issue with your account? Our support team is
+                    available on WhatsApp to help you.
+                    Send us a direct message and we'll be happy
+                    to assist you.
                 </p>
 
                 <a
-                    href="YOUR_WHATSAPP_INVITE_LINK"
+                    href="https://wa.me/YOUR_PHONE_NUMBER?text=Hello%20PH%20Logs%20Support%2C%20I%20need%20assistance."
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="telegram-btn whatsapp-btn"
+                    className="whatsapp-btn"
                 >
                     <FiMessageCircle />
-                    Join WhatsApp Community
+                    Chat with Support
                 </a>
 
                 <button
