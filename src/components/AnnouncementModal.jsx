@@ -1,4 +1,3 @@
-
 import { useState, useEffect } from "react";
 import {
     FiX,
@@ -52,7 +51,7 @@ const AnnouncementModal = () => {
                 </p>
 
                 <a
-                    href="https://wa.me/YOUR_PHONE_NUMBER?text=Hello%20PH%20Logs%20Support%2C%20I%20need%20assistance."
+                    href="https://wa.me/08103405111?text=Hello%20PH%20Logs%20Support%2C%20I%20need%20assistance."
                     target="_blank"
                     rel="noopener noreferrer"
                     className="whatsapp-btn"
