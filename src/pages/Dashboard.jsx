@@ -22,8 +22,6 @@ import "../styles/dashboard.css";
 
 const Dashboard = () => {
 
-    const navigate = useNavigate();
-
     const [loading, setLoading] = useState(true);
 
     const [stats, setStats] = useState({
