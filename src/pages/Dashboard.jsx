@@ -13,8 +13,9 @@ import {
     FaCommentDots,
     FaChartLine,
     FaClipboardList,
-    FaHeadset,
 } from "react-icons/fa";
+
+import { FaWhatsapp } from "react-icons/fa";
 
 import "../styles/dashboard.css";
 
@@ -164,18 +165,20 @@ const Dashboard = () => {
 
         </div>
 
-        {/* FLOATING SUPPORT BUTTON */}
-        <button
-            className="floating-support"
-            onClick={() => navigate("/support")}
-            aria-label="Open support"
-        >
-            <FaHeadset />
+       {/* FLOATING WHATSAPP BUTTON */}
+<a
+    href="https://wa.me/234XXXXXXXXXX"
+    className="floating-whatsapp"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with us on WhatsApp"
+>
+    <FaWhatsapp />
 
-            <span>
-                Support
-            </span>
-        </button>
+    <span>
+        WhatsApp Support
+    </span>
+</a>
 
 
         </>
